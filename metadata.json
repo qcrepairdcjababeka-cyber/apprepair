@@ -1,0 +1,7 @@
+{
+  "name": "SLoc Master Inventory Handover",
+  "description": "A professional warehouse inventory handover system specifically designed for SLOC 1000 and 1001 storage locations with real-time analytics and AI-powered reporting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

@@ -92,7 +92,7 @@ const App: React.FC = () => {
             className={`w-full flex items-center gap-3 px-6 py-4 transition-colors ${activeTab === 'tugu' ? 'bg-orange-800 border-l-4 border-orange-400' : 'hover:bg-indigo-800/50'}`}
           >
             <Building2 className="w-5 h-5" />
-            Serah Terima Tugu
+            Data Serah Terima Tugu
           </button>
           <button 
             onClick={() => setActiveTab('add')}
